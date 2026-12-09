@@ -93,9 +93,12 @@ nav a { /* BOTONES DEL MENU*/
 }
 
 .boton{ /*boton hero p */
-    background: red; /*le realiza un destacado al boton solicita tu grua */
+    background-color: #dc0000; /*le realiza un destacado al boton solicita tu grua */
     color: white; /*le cambia el color a las letras del boton */
     text-decoration: none; /*elimina la ralla de abajo de la palabra */
+
+    font-weight: 700;       /* Grosor de las letras */
+    letter-spacing: 1px;   /* Separación entre letras */
     
     padding: 15px  30px; /*agranda el destacado de solicita tu grua */
     border-radius: 20px; /*reodea los bordes del boton solicita tu grua */
@@ -423,7 +426,7 @@ Preguntas frecuntes
 
 .pre p{
     text-align: center;
-    color: #666;
+    color: #333333;
     margin-bottom: 40px;
 }
 
